@@ -1,0 +1,13 @@
+services:
+  nodo1:
+    build:
+      context: .
+      dockerfile: Dockerfile.nodo1
+    ports:
+      - "5000:5000"
+  nodo2:
+    build:
+      context: .
+      dockerfile: Dockerfile.nodo2
+    ports:
+      - "5001:5001"
